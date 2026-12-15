@@ -1,0 +1,30 @@
+% !TEX program = lualatex
+\documentclass[a4paper,landscape]{article}
+
+\usepackage[margin=0pt]{geometry}
+\usepackage{pdfpages}
+\usepackage[bookmarks=false]{hyperref}
+\hypersetup{
+    pdftitle={In die Nativitatis Domini},
+    pdfauthor={Georges Kmeid},
+    pdfdisplaydoctitle=true,
+    pdfpagemode=UseNone,
+    pdfstartview=Fit,
+    pdfpagelayout=SinglePage,
+    pdfduplex=DuplexFlipShortEdge,
+    pdfprintscaling=None,
+}
+
+\edef\missalpdf{\directlua{dofile("name.lua")}.pdf}
+
+\pagestyle{empty}
+
+\begin{document}
+
+    \includepdf[
+        pages=-,
+        booklet,
+        nup=2x1
+    ]{\missalpdf}
+
+\end{document}

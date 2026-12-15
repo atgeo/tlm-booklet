@@ -1,0 +1,96 @@
+% !TeX document-id = {da42494e-e543-4219-8b00-224999bdea45}
+% !TEX program = lualatex
+\documentclass[11pt,twoside]{article}
+\usepackage[a5paper, margin=1.27cm, top=1cm, headheight=15pt, headsep=5pt, includehead]{geometry}
+\usepackage{fontspec}
+\usepackage[symbolsonly]{drm}
+\def\encodingdefault{TU}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{lettrine}
+\usepackage{paracol}
+\usepackage{setspace}
+\usepackage[autocompile]{gregoriotex}
+\usepackage{needspace}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+	pdfauthor={Georges Kmeid},
+	pdftitle={In die Nativitatis Domini},
+	pdfpagemode=UseNone,
+}
+
+\setmainfont{EB Garamond}
+
+\newlength{\bodyparindent}
+\setlength{\bodyparindent}{\parindent}
+\setlength{\parindent}{0pt}
+
+\grechangestyle{annotation}{\small\scshape}
+\gresetmodenumbersystem{roman-majuscule}
+\grechangestaffsize{14}
+\grechangedim{annotationraise}{0.05cm}{scalable}
+
+\setlength{\columnsep}{1.4em}
+\setlength{\columnseprule}{0.4pt}
+
+\newlength{\beforesectionskip}
+\setlength{\beforesectionskip}{10pt}
+\newlength{\aftertitleskip}
+\setlength{\aftertitleskip}{2.5pt}
+% Optional argument is how much of the next block must fit with the title
+% (Word's "keep with next"). Chants pass 5.5cm; text uses a few lines.
+\newcounter{sectionbookmark}
+\newcommand{\sectiontitle}[2][5\baselineskip]{%
+    \par
+    \Needspace{#1}%
+    \addvspace{\beforesectionskip}%
+    \noindent
+    \stepcounter{sectionbookmark}%
+    \pdfbookmark[0]{#2}{sec.\arabic{sectionbookmark}}%
+    {\Large\scshape #2}\par
+    \nobreak
+    \vspace{\aftertitleskip}%
+}
+
+\fancypagestyle{opening}{%
+    \fancyhf{}%
+    \renewcommand{\headrulewidth}{0pt}%
+    \renewcommand{\footrulewidth}{0pt}%
+}
+
+\fancypagestyle{missal}{%
+    \fancyhf{}%
+    \fancyhead[LE,RO]{\small\thepage}%
+    \fancyhead[C]{\small In die Nativitatis Domini}%
+    \renewcommand{\headrulewidth}{0.4pt}%
+    \renewcommand{\footrulewidth}{0pt}%
+}
+
+\begin{document}
+
+    \input{sections/title}
+
+    \pagestyle{missal}
+    \input{sections/intro}
+    \input{sections/confiteor}
+    \input{sections/introit}
+    \input{sections/kyrie}
+    \input{sections/gloria}
+    \input{sections/oratio}
+    \input{sections/lectio}
+    \input{sections/graduale}
+    \input{sections/alleluia}
+    \input{sections/evangelium}
+    \input{sections/credo}
+    \input{sections/offertorium}
+    \input{sections/secreta}
+    \input{sections/prefatio}
+    \input{sections/sanctus}
+    \input{sections/pater-noster}
+    \input{sections/agnus-dei}
+    \input{sections/communio}
+    \input{sections/postcommunio}
+    \input{sections/benedictio}
+    \input{sections/finis}
+
+\end{document}

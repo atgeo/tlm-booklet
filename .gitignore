@@ -1,0 +1,25 @@
+.env
+
+*.pdf
+
+# LuaLaTeX / latexmk
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+*.gaux
+
+# GregorioTeX / luamplib (autocompile writes tmp-gre/ and *+mp.sh)
+tmp-gre/
+luamplib_cache/
+*.gtex
+*.glog
+*+mp.sh
+
+# OS and editor
+.DS_Store
+.idea/
