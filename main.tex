@@ -10,6 +10,8 @@
 \newenvironment{en}{\otherlanguage{english}}{\endotherlanguage}
 \usepackage{amssymb}
 \usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{rubricred}{RGB}{153,0,0}
 \newcommand{\direction}[1]{{\footnotesize\textls[-30] #1}}
 \usepackage{graphicx}
 \usepackage{fancyhdr}
@@ -55,7 +57,7 @@
     \noindent
     \stepcounter{sectionbookmark}%
     \pdfbookmark[0]{#2}{sec.\arabic{sectionbookmark}}%
-    {\Large\scshape #2}\par
+    {\Large\scshape\color{rubricred}#2}\par
     \nobreak
     \vspace{\aftertitleskip}%
 }
