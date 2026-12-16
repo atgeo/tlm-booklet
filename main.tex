@@ -5,6 +5,9 @@
 \usepackage{fontspec}
 \usepackage[symbolsonly]{drm}
 \def\encodingdefault{TU}
+% Last option is the main language. English passages use the en environment.
+\usepackage[english, ecclesiasticallatin]{babel}
+\newenvironment{en}{\otherlanguage{english}}{\endotherlanguage}
 \usepackage{graphicx}
 \usepackage{fancyhdr}
 \usepackage{lettrine}
