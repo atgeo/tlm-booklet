@@ -8,6 +8,8 @@
 % Last option is the main language. English passages use the en environment.
 \usepackage[english, ecclesiasticallatin]{babel}
 \newenvironment{en}{\otherlanguage{english}}{\endotherlanguage}
+\usepackage{amssymb}
+\usepackage{microtype}
 \usepackage{graphicx}
 \usepackage{fancyhdr}
 \usepackage{lettrine}
@@ -20,6 +22,8 @@
 	pdfauthor={Georges Kmeid},
 	pdftitle={In die Nativitatis Domini},
 	pdfpagemode=UseNone,
+    pdfstartview=Fit,
+	pdfpagelayout=TwoPageRight,
 }
 
 \setmainfont{EB Garamond}
