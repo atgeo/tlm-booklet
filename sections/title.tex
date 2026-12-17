@@ -1,26 +1,32 @@
 \begin{titlepage}
-	\vspace*{\fill}
+	\AddToHookNext{shipout/foreground}{%
+		\linethickness{1.8pt}%
+		\put(1.27cm,-\dimexpr\paperheight-1.27cm\relax){%
+			\framebox(\dimexpr\paperwidth-2.54cm\relax,%
+				\dimexpr\paperheight-2.54cm\relax){}%
+		}%
+		\put(0,-\paperheight){%
+			\begin{minipage}[b][\paperheight][c]{\paperwidth}
+				\centering
+				{\Huge\scshape\color{rubricred}
+					In Nativitate Domini\\
+					Ad Tertiam Missam in Die\par
+				}
 
-	\begin{center}
-		{\Huge\scshape\color{rubricred}
-			In Nativitate Domini\\
-			Ad Tertiam Missam in Die\par
-		}
+				\vspace{1.8cm}
 
-		\vspace{1.8cm}
+				\hspace{0.92cm}%
+				\rule{0.46cm}{3.2cm}%
+				\hspace{-1.38cm}%
+				\raisebox{1.82cm}{\rule{2.30cm}{0.46cm}}
 
-		% Latin cross
-		\hspace{0.92cm}%
-		\rule{0.46cm}{3.2cm}%
-		\hspace{-1.38cm}%
-		\raisebox{1.82cm}{\rule{2.30cm}{0.46cm}}
+				\vspace{1.8cm}
 
-		\vspace{1.8cm}
-
-		{\LARGE\scshape The Nativity of Our Lord (Missa Tertia)}\\[1em]
-		{\setstretch{1.2}\LARGE\scshape Missa in Cantu Forma Extraordinaria\\
-		Iuxta Rubricam Anni 1962\\}
-	\end{center}
-
-	\vspace*{\fill}
+				{\LARGE\scshape The Nativity of Our Lord (Missa Tertia)}\\[1em]
+				{\setstretch{1.2}\LARGE\scshape Missa in Cantu Forma Extraordinaria\\
+				Iuxta Rubricam Anni 1962\par}
+			\end{minipage}%
+		}%
+	}%
+	\null
 \end{titlepage}
