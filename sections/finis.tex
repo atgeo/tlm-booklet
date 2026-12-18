@@ -2,5 +2,10 @@
 \par
 \vspace{2.4em}
 \noindent\hrulefill\hspace{0.5cm}%
-\raisebox{-0.5\height}{\LARGE\fleurdelis}%
+% The symbol font's outlines. Without this map line LuaTeX draws the bitmap.
+\pdfextension mapline {=drmsym17 drmsym17 <drmsym17.pfb}%
+\raisebox{-0.5\height}{%
+  \font\fleurfont=drmsym17 at 17.28pt
+  \fleurfont\char111%
+}%
 \hspace{0.5cm}\hrulefill\par
