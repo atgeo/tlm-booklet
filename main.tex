@@ -29,6 +29,10 @@
     pdfstartview=Fit,
 	pdfpagelayout=TwoPageRight,
 }
+% One sRGB profile, used wherever the page paints DeviceRGB.
+\usepackage{colorspace}
+\edef\srgbprofile{\directlua{tex.sprint(-2, kpse.find_file("sRGB.icc"))}}
+\definecolorspace*{sRGB}{iccbased}{\srgbprofile}
 
 \setmainfont{EB Garamond}
 
